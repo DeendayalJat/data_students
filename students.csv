@@ -1,0 +1,11 @@
+,student_id,name,course,duration,fees
+0,101,Amit,Python,3 months,15000
+1,102,Riya,Data Science,6 months,30000
+2,103,Rahul,Java,4 months,20000
+3,104,Neha,Python,3 months,15000
+4,105,Karan,SQL,2 months,12000
+5,106,Pooja,Machine Learning,6 months,35000
+6,107,Vikas,Java,4 months,20000
+7,108,Anjali,Python,3 months,15000
+8,109,Rohit,SQL,2 months,12000
+9,110,Sneha,Data Science,6 months,30000
